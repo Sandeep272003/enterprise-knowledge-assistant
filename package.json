@@ -4,8 +4,8 @@
   "description": "Production-grade Enterprise Knowledge Assistant with Multi-Format RAG, powered by Groq (llama-3.3-70b-versatile)",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js",
+    "start": "node init && node server.js",
+    "dev": "node init && node --watch server.js",
     "test": "node tests/run_tests.js",
     "evaluate": "node tests/run_evaluation.js"
   },
